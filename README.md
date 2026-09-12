@@ -1,14 +1,40 @@
-# Site de Impressão 3D — NuRIA Maker
+# site-impressao-3d
 
-Catálogo central das ferramentas de impressão 3D do NuRIA, seguindo a identidade visual do site de corte a laser.
+Site central de ferramentas para impressão 3D do NuRIA Maker, seguindo a mesma organização visual do site de corte a laser.
 
-## Ferramenta disponível
+## Endereço esperado no GitHub Pages
 
-- **Gerador Paramétrico 3D**
-  - prévia tridimensional em tempo real;
-  - formas geométricas e peças Maker;
-  - geração STL sob demanda;
-  - link para `https://marangoni.github.io/gerador-3d-parametrico/`.
+```text
+https://marangoni.github.io/site-impressao-3d/
+```
+
+## Ferramentas disponíveis
+
+### Gerador Paramétrico 3D
+
+```text
+https://marangoni.github.io/gerador-3d-parametrico/
+```
+
+Recursos:
+
+- prévia tridimensional em tempo real com Three.js;
+- formas geométricas e peças Maker;
+- geração STL sob demanda.
+
+### Gerador de Chaveiros 3D
+
+```text
+https://marangoni.github.io/gerador-chaveiro-3d/
+```
+
+Recursos atuais:
+
+- importação de SVG;
+- conversão do contorno em base 3D;
+- letras em alto-relevo;
+- opção de letras vazadas/passantes;
+- exportação STL.
 
 ## Estrutura
 
@@ -20,7 +46,8 @@ site-impressao-3d/
 ├── README.md
 └── assets/
     └── img/
-        └── gerador-parametrico-3d.svg
+        ├── gerador-parametrico-3d.svg
+        └── gerador-chaveiro-3d.svg
 ```
 
 ## Teste local
@@ -36,30 +63,12 @@ Abra:
 http://localhost:8005
 ```
 
-## GitHub Pages
+## Publicação
 
-Nome de repositório sugerido:
+Repositório:
 
 ```text
 site-impressao-3d
 ```
 
-Depois de enviar os arquivos, habilite o GitHub Pages para a branch `main` / diretório raiz.
-
-O endereço esperado será:
-
-```text
-https://marangoni.github.io/site-impressao-3d/
-```
-
-## Expansão futura
-
-A grade de ferramentas foi preparada para receber novos cards, como:
-
-- organizador de STL na mesa;
-- analisador de STL;
-- geradores de calibração;
-- calculadora de custo e filamento;
-- analisador de G-code.
-
-Esses itens não aparecem na página atual; por enquanto, somente o Gerador Paramétrico 3D está publicado no catálogo.
+No GitHub Pages, publique a branch `main` a partir da raiz do repositório.

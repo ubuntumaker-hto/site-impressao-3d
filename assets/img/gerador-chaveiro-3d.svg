@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Gerador de Chaveiros 3D</title>
+  <desc id="desc">Chaveiro 3D com letras em relevo e letras vazadas</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#eee8e2"/>
+    </linearGradient>
+
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0a430"/>
+      <stop offset="1" stop-color="#cf6d00"/>
+    </linearGradient>
+
+    <linearGradient id="lateral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#75445a"/>
+      <stop offset="1" stop-color="#531c33"/>
+    </linearGradient>
+
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#531c33" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <g filter="url(#sombra)" transform="translate(95 110)">
+    <!-- sombra/base inferior -->
+    <path
+      d="M75 52 H535 Q566 52 566 84 V212 Q566 244 535 244 H75 Q38 244 38 207 V89 Q38 52 75 52 Z"
+      fill="#531c33" opacity=".22"
+      transform="translate(0 24)"
+    />
+
+    <!-- base principal -->
+    <path
+      d="M75 52 H535 Q566 52 566 84 V212 Q566 244 535 244 H75 Q38 244 38 207 V89 Q38 52 75 52 Z"
+      fill="url(#base)"
+      stroke="#531c33"
+      stroke-width="5"
+    />
+
+    <!-- furo da argola -->
+    <circle
+      cx="92"
+      cy="148"
+      r="28"
+      fill="#f3eee8"
+      stroke="#531c33"
+      stroke-width="5"
+    />
+
+    <!-- detalhe alto relevo -->
+    <g transform="translate(170 94)" fill="url(#lateral)" stroke="#3a1225" stroke-width="3">
+      <path d="M0 0 H38 V34 H76 V0 H114 V110 H76 V68 H38 V110 H0 Z"/>
+      <path d="M137 0 H202 Q245 0 245 39 Q245 76 202 76 H175 V110 H137 Z
+               M175 29 V48 H199 Q209 48 209 39 Q209 29 199 29 Z"
+            fill-rule="evenodd"/>
+    </g>
+
+    <!-- exemplo de letra vazada -->
+    <g transform="translate(445 94)">
+      <path
+        d="M0 110 L38 0 H78 L116 110 H78 L72 88 H44 L38 110 Z
+           M51 60 H65 L58 34 Z"
+        fill="#f3eee8"
+        stroke="#531c33"
+        stroke-width="4"
+        fill-rule="evenodd"
+      />
+    </g>
+  </g>
+
+  <g transform="translate(52 43)">
+    <rect width="226" height="44" rx="22" fill="#531c33"/>
+    <text x="113" y="28" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.15">
+      CHAVEIROS 3D
+    </text>
+  </g>
+
+  <text x="748" y="452" text-anchor="end" fill="#8a880d" font-family="Arial, sans-serif" font-size="20" font-weight="700">
+    SVG → STL
+  </text>
+</svg>

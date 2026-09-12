@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ferramentas para Impressão 3D - NuRIA Maker</title>
+    <title>site-impressao-3d - NuRIA Maker</title>
 
     <meta
         name="description"
-        content="Ferramentas e geradores para impressão 3D desenvolvidos para uso em laboratório Maker pelo NuRIA."
+        content="site-impressao-3d: catálogo de ferramentas e geradores para impressão 3D do NuRIA Maker."
     >
 
     <link rel="stylesheet" href="style.css?v=1">
@@ -32,9 +32,15 @@
             </span>
         </a>
 
-        <span class="topo-badge">
-            Fabricação Digital
-        </span>
+        <div class="topo-acoes">
+            <span class="topo-site">
+                site-impressao-3d
+            </span>
+
+            <span class="topo-badge">
+                Fabricação Digital
+            </span>
+        </div>
 
     </div>
 </header>
@@ -149,7 +155,7 @@
 
         <div
             id="gradeFerramentas"
-            class="grade-modelos grade-modelos-inicial"
+            class="grade-modelos grade-modelos-inicial grade-modelos-dois"
         >
 
             <!-- ================================= -->
@@ -202,6 +208,69 @@
                     <a
                         class="botao-modelo"
                         href="https://marangoni.github.io/gerador-3d-parametrico/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Abrir gerador
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ================================= -->
+            <!-- GERADOR DE CHAVEIROS 3D           -->
+            <!-- ================================= -->
+
+            <article
+                class="modelo-card"
+                data-categorias="modelagem gerador stl chaveiro"
+            >
+
+                <div class="modelo-imagem">
+
+                    <img
+                        src="assets/img/gerador-chaveiro-3d.svg"
+                        alt="Ilustração de um chaveiro com letras em relevo e opção de letras vazadas"
+                    >
+
+                    <span class="badge-card">
+                        GERADOR
+                    </span>
+
+                </div>
+
+
+                <div class="modelo-conteudo">
+
+                    <div class="modelo-meta">
+                        <span>Chaveiro</span>
+                        <span>SVG</span>
+                        <span>STL</span>
+                    </div>
+
+                    <h3>
+                        Gerador de Chaveiros 3D
+                    </h3>
+
+                    <p>
+                        Transforme SVGs de chaveiros em modelos 3D.
+                        Ajuste a espessura da base, gere letras em alto-relevo
+                        ou vazadas e exporte o resultado em STL.
+                    </p>
+
+                    <div class="modelo-recursos">
+                        <span>Importação SVG</span>
+                        <span>Alto-relevo</span>
+                        <span>Letras vazadas</span>
+                        <span>Exportação STL</span>
+                    </div>
+
+                    <a
+                        class="botao-modelo"
+                        href="https://marangoni.github.io/gerador-chaveiro-3d/"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
