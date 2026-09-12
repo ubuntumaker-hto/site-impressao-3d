@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ferramentas para Impressão 3D - NuRIA Maker</title>
+
+    <meta
+        name="description"
+        content="Ferramentas e geradores para impressão 3D desenvolvidos para uso em laboratório Maker pelo NuRIA."
+    >
+
+    <link rel="stylesheet" href="style.css?v=1">
+</head>
+
+<body>
+
+<header class="topo">
+    <div class="topo-conteudo">
+
+        <a
+            class="marca"
+            href="./"
+            aria-label="NuRIA Maker - página inicial"
+        >
+            <span class="marca-simbolo" aria-hidden="true">N</span>
+
+            <span class="marca-texto">
+                <strong>NuRIA</strong>
+                <small>Maker</small>
+            </span>
+        </a>
+
+        <span class="topo-badge">
+            Fabricação Digital
+        </span>
+
+    </div>
+</header>
+
+
+<main>
+
+    <!-- ===================================== -->
+    <!-- APRESENTAÇÃO                          -->
+    <!-- ===================================== -->
+
+    <section class="hero">
+
+        <div class="hero-conteudo">
+
+            <div class="hero-texto">
+
+                <p class="hero-kicker">
+                    NURIA • LABORATÓRIO MAKER
+                </p>
+
+                <h1>
+                    Ferramentas para
+                    <span>Impressão 3D</span>
+                </h1>
+
+                <p class="hero-descricao">
+                    Geradores e ferramentas para criação, preparação e
+                    fabricação de modelos tridimensionais diretamente no
+                    navegador. Ajuste os parâmetros, visualize o modelo e
+                    exporte arquivos prontos para levar ao fatiador.
+                </p>
+
+                <div class="hero-legenda" aria-label="Fluxo de trabalho">
+
+                    <span>
+                        <i class="ponto ponto-modelo"></i>
+                        modele no navegador
+                    </span>
+
+                    <span>
+                        <i class="ponto ponto-stl"></i>
+                        exporte STL
+                    </span>
+
+                    <span>
+                        <i class="ponto ponto-local"></i>
+                        processamento local
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+
+                <div class="hero-cena">
+
+                    <div class="hero-grade"></div>
+
+                    <div class="objeto objeto-cubo">
+                        <span class="face face-frente"></span>
+                        <span class="face face-topo"></span>
+                        <span class="face face-lado"></span>
+                    </div>
+
+                    <div class="objeto objeto-cilindro">
+                        <span class="cilindro-corpo"></span>
+                        <span class="cilindro-topo"></span>
+                    </div>
+
+                    <div class="objeto objeto-anel">
+                        <span class="anel-externo"></span>
+                        <span class="anel-interno"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================== -->
+    <!-- CATÁLOGO                              -->
+    <!-- ===================================== -->
+
+    <section class="catalogo">
+
+        <div class="catalogo-cabecalho">
+
+            <div>
+                <p class="secao-kicker">
+                    FERRAMENTAS DISPONÍVEIS
+                </p>
+
+                <h2>
+                    Escolha o que deseja criar
+                </h2>
+            </div>
+
+            <p class="catalogo-intro">
+                Esta página funciona como catálogo central das ferramentas de
+                impressão 3D do NuRIA. Cada aplicação permanece independente,
+                podendo evoluir sem alterar as demais.
+            </p>
+
+        </div>
+
+
+        <div
+            id="gradeFerramentas"
+            class="grade-modelos grade-modelos-inicial"
+        >
+
+            <!-- ================================= -->
+            <!-- GERADOR PARAMÉTRICO 3D            -->
+            <!-- ================================= -->
+
+            <article
+                class="modelo-card modelo-card-destaque"
+                data-categorias="modelagem gerador stl"
+            >
+
+                <div class="modelo-imagem">
+
+                    <img
+                        src="assets/img/gerador-parametrico-3d.svg"
+                        alt="Ilustração de formas tridimensionais paramétricas sobre uma mesa de impressão"
+                    >
+
+                    <span class="badge-card">
+                        GERADOR
+                    </span>
+
+                </div>
+
+
+                <div class="modelo-conteudo">
+
+                    <div class="modelo-meta">
+                        <span>3D</span>
+                        <span>Paramétrico</span>
+                        <span>STL</span>
+                    </div>
+
+                    <h3>
+                        Gerador Paramétrico 3D
+                    </h3>
+
+                    <p>
+                        Crie formas geométricas e peças Maker informando suas
+                        dimensões. Visualize o modelo em tempo real e gere o
+                        arquivo STL somente quando estiver pronto para exportar.
+                    </p>
+
+                    <div class="modelo-recursos">
+                        <span>Prévia 3D instantânea</span>
+                        <span>22 modelos paramétricos</span>
+                        <span>Exportação STL</span>
+                    </div>
+
+                    <a
+                        class="botao-modelo"
+                        href="https://marangoni.github.io/gerador-3d-parametrico/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Abrir gerador
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================== -->
+    <!-- COMO FUNCIONA                         -->
+    <!-- ===================================== -->
+
+    <section class="como-funciona">
+
+        <div class="como-funciona-conteudo">
+
+            <div class="como-funciona-cabecalho">
+
+                <p class="secao-kicker">
+                    COMO UTILIZAR
+                </p>
+
+                <h2>
+                    Do parâmetro à impressão
+                </h2>
+
+                <p>
+                    O site organiza ferramentas simples para as etapas mais
+                    comuns do fluxo de fabricação aditiva no laboratório.
+                </p>
+
+            </div>
+
+
+            <div class="passos">
+
+                <article class="passo">
+                    <span class="passo-numero">01</span>
+
+                    <div>
+                        <h3>Escolha o modelo</h3>
+
+                        <p>
+                            Selecione uma forma geométrica ou uma peça Maker
+                            disponível no gerador.
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="passo">
+                    <span class="passo-numero">02</span>
+
+                    <div>
+                        <h3>Ajuste as dimensões</h3>
+
+                        <p>
+                            Utilize sliders ou valores numéricos e acompanhe
+                            a prévia tridimensional em tempo real.
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="passo">
+                    <span class="passo-numero">03</span>
+
+                    <div>
+                        <h3>Gere o STL</h3>
+
+                        <p>
+                            Quando o modelo estiver pronto, gere o arquivo STL
+                            para exportação.
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="passo">
+                    <span class="passo-numero">04</span>
+
+                    <div>
+                        <h3>Fatie e imprima</h3>
+
+                        <p>
+                            Abra o STL no seu fatiador, configure material,
+                            suportes e parâmetros de impressão e envie para a
+                            impressora 3D.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================== -->
+    <!-- SOBRE                                 -->
+    <!-- ===================================== -->
+
+    <section class="sobre">
+
+        <div class="sobre-conteudo">
+
+            <div>
+
+                <p class="secao-kicker">
+                    PROJETO ABERTO
+                </p>
+
+                <h2>
+                    Ferramentas que crescem com o laboratório
+                </h2>
+
+            </div>
+
+            <p>
+                O catálogo foi preparado para receber novas aplicações sem
+                alterar a estrutura do site. Organizadores de STL, ferramentas
+                de calibração, analisadores de modelos e calculadoras poderão
+                ser adicionados posteriormente como novos módulos.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="rodape">
+
+    <div class="rodape-conteudo">
+
+        <div>
+            <strong>NuRIA Maker</strong>
+            <p>Ferramentas abertas para fabricação digital e educação tecnológica.</p>
+        </div>
+
+        <span>
+            <span id="anoAtual"></span>
+            · Impressão 3D
+        </span>
+
+    </div>
+
+</footer>
+
+<script src="script.js?v=1"></script>
+
+</body>
+</html>

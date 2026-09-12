@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Gerador Paramétrico 3D</title>
+  <desc id="desc">Formas tridimensionais sobre uma mesa quadriculada</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#eee8e2"/>
+    </linearGradient>
+
+    <linearGradient id="cuboFrente" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e99625"/>
+      <stop offset="1" stop-color="#cf6d00"/>
+    </linearGradient>
+
+    <linearGradient id="cilindro" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#531c33"/>
+      <stop offset="0.55" stop-color="#8a5a70"/>
+      <stop offset="1" stop-color="#531c33"/>
+    </linearGradient>
+
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#531c33" flood-opacity="0.16"/>
+    </filter>
+
+    <pattern id="grade" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#531c33" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <path d="M0 353 L800 270 L800 500 L0 500 Z" fill="#f3eee9"/>
+  <path d="M0 353 L800 270 L800 500 L0 500 Z" fill="url(#grade)" opacity="0.95"/>
+
+  <!-- bloco -->
+  <g filter="url(#sombra)" transform="translate(105 114)">
+    <polygon points="0,75 145,50 145,188 0,214" fill="url(#cuboFrente)" stroke="#531c33" stroke-width="4"/>
+    <polygon points="145,50 215,89 215,226 145,188" fill="#8a880d" stroke="#531c33" stroke-width="4"/>
+    <polygon points="0,75 69,114 215,89 145,50" fill="#fcc52d" stroke="#531c33" stroke-width="4"/>
+  </g>
+
+  <!-- cilindro -->
+  <g filter="url(#sombra)" transform="translate(493 82)">
+    <path d="M0 56 C0 24 142 24 142 56 L142 207 C142 238 0 238 0 207 Z" fill="url(#cilindro)" stroke="#3d1627" stroke-width="4"/>
+    <ellipse cx="71" cy="56" rx="71" ry="34" fill="#75445a" stroke="#3d1627" stroke-width="4"/>
+    <ellipse cx="71" cy="207" rx="71" ry="31" fill="#4a182d" opacity="0.35"/>
+  </g>
+
+  <!-- flange -->
+  <g filter="url(#sombra)" transform="translate(306 292) rotate(-7)">
+    <ellipse cx="96" cy="61" rx="96" ry="61" fill="#8a880d" stroke="#535014" stroke-width="4"/>
+    <ellipse cx="96" cy="61" rx="36" ry="23" fill="#efeae4" stroke="#535014" stroke-width="4"/>
+
+    <g fill="#efeae4" stroke="#535014" stroke-width="3">
+      <ellipse cx="47" cy="37" rx="10" ry="7"/>
+      <ellipse cx="145" cy="37" rx="10" ry="7"/>
+      <ellipse cx="47" cy="84" rx="10" ry="7"/>
+      <ellipse cx="145" cy="84" rx="10" ry="7"/>
+    </g>
+  </g>
+
+  <g transform="translate(51 43)">
+    <rect width="212" height="44" rx="22" fill="#531c33"/>
+    <text x="106" y="28" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.3">
+      MODELOS PARAMÉTRICOS
+    </text>
+  </g>
+
+  <text x="747" y="454" text-anchor="end" fill="#531c33" opacity="0.62" font-family="Arial, sans-serif" font-size="21" font-weight="700">
+    STL
+  </text>
+</svg>
