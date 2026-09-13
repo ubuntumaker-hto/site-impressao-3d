@@ -146,6 +146,20 @@ a {
     letter-spacing: 0.05em;
 }
 
+.topo-versao {
+    padding: 4px 7px;
+
+    background: #fff8e8;
+    border: 1px solid #ead8ad;
+    border-radius: 999px;
+
+    color: var(--ubuntu-laranja);
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
 .topo-badge {
     padding: 7px 11px;
 
@@ -952,6 +966,10 @@ a {
     .topo-site,
     .topo-badge {
         display: none;
+    }
+
+    .topo-versao {
+        display: inline-flex;
     }
 
     .hero-conteudo,

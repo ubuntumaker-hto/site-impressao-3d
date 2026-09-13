@@ -1,5 +1,7 @@
 # site-impressao-3d
 
+Versão `v0.2.1`.
+
 Site central de ferramentas para impressão 3D do NuRIA Maker, seguindo a mesma organização visual do site de corte a laser.
 
 ## Endereço esperado no GitHub Pages
@@ -89,3 +91,20 @@ site-impressao-3d
 ```
 
 No GitHub Pages, publique a branch `main` a partir da raiz do repositório.
+
+
+## Identificação da versão
+
+A versão publicada do site agora aparece diretamente na interface:
+
+```text
+v0.2.1
+```
+
+Ela é exibida:
+
+- no cabeçalho, ao lado de `site-impressao-3d`;
+- no rodapé, junto ao ano e à identificação `Impressão 3D`.
+
+Isso facilita confirmar rapidamente se o GitHub Pages já carregou a versão
+mais recente após uma atualização.
