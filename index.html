@@ -11,7 +11,7 @@
         content="site-impressao-3d: catálogo de ferramentas e geradores para impressão 3D do NuRIA Maker."
     >
 
-    <link rel="stylesheet" href="style.css?v=1">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body>
@@ -155,7 +155,7 @@
 
         <div
             id="gradeFerramentas"
-            class="grade-modelos grade-modelos-inicial grade-modelos-dois"
+            class="grade-modelos grade-modelos-inicial grade-modelos-tres"
         >
 
             <!-- ================================= -->
@@ -282,6 +282,70 @@
 
             </article>
 
+
+            <!-- ================================= -->
+            <!-- AGREGADOR DE IMPRESSÃO 3D         -->
+            <!-- ================================= -->
+
+            <article
+                class="modelo-card"
+                data-categorias="preparacao organizacao stl mesa impressao"
+            >
+
+                <div class="modelo-imagem">
+
+                    <img
+                        src="assets/img/agregador-impressao-3d.svg"
+                        alt="Ilustração de vários modelos STL organizados sobre a mesa de uma impressora 3D"
+                    >
+
+                    <span class="badge-card">
+                        ORGANIZADOR
+                    </span>
+
+                </div>
+
+
+                <div class="modelo-conteudo">
+
+                    <div class="modelo-meta">
+                        <span>STL</span>
+                        <span>Mesa</span>
+                        <span>Ender 5</span>
+                    </div>
+
+                    <h3>
+                        Agregador de Impressão 3D
+                    </h3>
+
+                    <p>
+                        Selecione uma pasta com vários arquivos STL e organize
+                        automaticamente os modelos na mesa de impressão.
+                        O sistema prioriza a região central e cria novas mesas
+                        quando necessário.
+                    </p>
+
+                    <div class="modelo-recursos">
+                        <span>Importação por pasta</span>
+                        <span>Organização automática</span>
+                        <span>Área prioritária central</span>
+                        <span>Exportação de mesas STL</span>
+                    </div>
+
+                    <a
+                        class="botao-modelo"
+                        href="https://marangoni.github.io/agregador-impressao-3d/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Abrir agregador
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
         </div>
 
     </section>
@@ -306,8 +370,9 @@
                 </h2>
 
                 <p>
-                    O site organiza ferramentas simples para as etapas mais
-                    comuns do fluxo de fabricação aditiva no laboratório.
+                    O site organiza ferramentas simples para criação,
+                    preparação e organização dos modelos antes da fabricação
+                    aditiva no laboratório.
                 </p>
 
             </div>
@@ -361,12 +426,12 @@
                     <span class="passo-numero">04</span>
 
                     <div>
-                        <h3>Fatie e imprima</h3>
+                        <h3>Organize, fatie e imprima</h3>
 
                         <p>
-                            Abra o STL no seu fatiador, configure material,
-                            suportes e parâmetros de impressão e envie para a
-                            impressora 3D.
+                            Quando houver vários modelos, organize-os no
+                            agregador. Depois abra a mesa no fatiador, configure
+                            material, suportes e parâmetros de impressão.
                         </p>
                     </div>
                 </article>
@@ -400,9 +465,10 @@
 
             <p>
                 O catálogo foi preparado para receber novas aplicações sem
-                alterar a estrutura do site. Organizadores de STL, ferramentas
-                de calibração, analisadores de modelos e calculadoras poderão
-                ser adicionados posteriormente como novos módulos.
+                alterar a estrutura do site. Geradores paramétricos, chaveiros
+                e o agregador de STL já compartilham este espaço; ferramentas
+                de calibração, analisadores e calculadoras poderão ser
+                adicionados posteriormente.
             </p>
 
         </div>
@@ -430,7 +496,7 @@
 
 </footer>
 
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 
 </body>
 </html>

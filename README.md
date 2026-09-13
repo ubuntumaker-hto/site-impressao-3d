@@ -28,13 +28,29 @@ Recursos:
 https://marangoni.github.io/gerador-chaveiro-3d/
 ```
 
-Recursos atuais:
+Recursos:
 
 - importação de SVG;
-- conversão do contorno em base 3D;
-- letras em alto-relevo;
-- opção de letras vazadas/passantes;
+- exemplos de nomes e emojis;
+- base e alto-relevo configuráveis;
+- letras vazadas/passantes;
 - exportação STL.
+
+### Agregador de Impressão 3D
+
+```text
+https://marangoni.github.io/agregador-impressao-3d/
+```
+
+Recursos:
+
+- seleção de uma pasta contendo vários STL;
+- organização automática na mesa;
+- mesa padrão da Ender 5;
+- prioridade para a área central segura;
+- inclusão e exclusão de modelos da mesa;
+- reorganização automática;
+- exportação das mesas organizadas.
 
 ## Estrutura
 
@@ -47,13 +63,14 @@ site-impressao-3d/
 └── assets/
     └── img/
         ├── gerador-parametrico-3d.svg
-        └── gerador-chaveiro-3d.svg
+        ├── gerador-chaveiro-3d.svg
+        └── agregador-impressao-3d.svg
 ```
 
 ## Teste local
 
 ```bash
-cd site-impressao-3d
+cd site-impressao-3d-v0.2.0
 python3 -m http.server 8005 > servidor.log 2>&1 &
 ```
 

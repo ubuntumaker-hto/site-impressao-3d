@@ -565,6 +565,11 @@ a {
         repeat(2, minmax(0, 440px));
 }
 
+.grade-modelos-tres {
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+}
+
 .modelo-card {
     min-width: 0;
     overflow: hidden;
@@ -991,7 +996,8 @@ a {
     }
 
     .grade-modelos-inicial,
-    .grade-modelos-dois {
+    .grade-modelos-dois,
+    .grade-modelos-tres {
         grid-template-columns: 1fr;
     }
 

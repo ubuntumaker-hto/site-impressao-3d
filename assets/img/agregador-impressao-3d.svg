@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#eee8e2"/>
+    </linearGradient>
+
+    <linearGradient id="piece" x1="0" x2="1">
+      <stop offset="0" stop-color="#E17D01"/>
+      <stop offset="1" stop-color="#F0A43A"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#531C33" flood-opacity=".14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- mesa -->
+  <g transform="translate(165 72) skewX(-7)" filter="url(#shadow)">
+    <rect x="0" y="0" width="470" height="340" rx="8" fill="#fff" stroke="#531C33" stroke-width="5"/>
+    <g stroke="#ddd3cc" stroke-width="2">
+      <path d="M47 0V340M94 0V340M141 0V340M188 0V340M235 0V340M282 0V340M329 0V340M376 0V340M423 0V340"/>
+      <path d="M0 34H470M0 68H470M0 102H470M0 136H470M0 170H470M0 204H470M0 238H470M0 272H470M0 306H470"/>
+    </g>
+
+    <!-- área prioritária -->
+    <rect x="85" y="62" width="300" height="216" rx="5" fill="none" stroke="#E17D01" stroke-width="5"/>
+
+    <!-- peças -->
+    <g fill="url(#piece)" stroke="#531C33" stroke-width="3">
+      <rect x="115" y="92" width="70" height="52" rx="8"/>
+      <circle cx="235" cy="118" r="34"/>
+      <rect x="286" y="89" width="63" height="60" rx="15"/>
+
+      <path d="M116 186h86v50h-86z"/>
+      <path d="M230 176l42 24-42 24-42-24z"/>
+      <rect x="292" y="178" width="64" height="58" rx="8"/>
+    </g>
+
+    <!-- uma peça fora da área prioritária -->
+    <g fill="#8A880D" stroke="#531C33" stroke-width="3">
+      <rect x="399" y="146" width="43" height="66" rx="8"/>
+    </g>
+  </g>
+
+  <g transform="translate(90 425)">
+    <rect width="620" height="48" rx="24" fill="#531C33"/>
+    <text x="310" y="31"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="20"
+          font-weight="700"
+          fill="#fff">
+      organize STL • priorize o centro • exporte a mesa
+    </text>
+  </g>
+</svg>
