@@ -7,7 +7,7 @@ Site central de ferramentas para impressão 3D do NuRIA Maker, seguindo a mesma 
 ## Endereço esperado no GitHub Pages
 
 ```text
-https://marangoni.github.io/site-impressao-3d/
+https://ubuntumaker-hto.github.io/site-impressao-3d/
 ```
 
 ## Ferramentas disponíveis
@@ -15,7 +15,7 @@ https://marangoni.github.io/site-impressao-3d/
 ### Gerador Paramétrico 3D
 
 ```text
-https://marangoni.github.io/gerador-3d-parametrico/
+https://ubuntumaker-hto.github.io/gerador-3d-parametrico/
 ```
 
 Recursos:
@@ -27,7 +27,7 @@ Recursos:
 ### Gerador de Chaveiros 3D
 
 ```text
-https://marangoni.github.io/gerador-chaveiro-3d/
+https://ubuntumaker-hto.github.io/gerador-chaveiro-3d/
 ```
 
 Recursos:
@@ -41,7 +41,7 @@ Recursos:
 ### Agregador de Impressão 3D
 
 ```text
-https://marangoni.github.io/agregador-impressao-3d/
+https://ubuntumaker-hto.github.io/agregador-impressao-3d/
 ```
 
 Recursos:
