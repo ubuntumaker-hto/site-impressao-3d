@@ -12,9 +12,35 @@
     >
 
     <link rel="stylesheet" href="style.css?v=0.2.1">
+    <link rel="stylesheet" href="analytics.css">
+    <script type="module">
+        import { initAnalytics } from "./analytics.js";
+
+        initAnalytics({
+            measurementId: "G-M36REG812P",
+            productionUrl: new URL("https://ubuntumaker-hto.github.io/site-impressao-3d/"),
+            pageTitle: "Catálogo de Impressão 3D — UbuntuMaker",
+            environment: "test",
+            preferenceKey: "ubuntumaker-site-impressao-3d-analytics-v1",
+            cookiePrefix: "um_site_impressao_3d",
+            notice: document.querySelector("#aviso-cookies"),
+            preferences: document.querySelector("#preferencias-cookies"),
+            accept: document.querySelector("#aceitar-cookies"),
+            refuse: document.querySelector("#recusar-cookies"),
+        });
+    </script>
 </head>
 
 <body>
+
+<section id="aviso-cookies" class="aviso-cookies" aria-label="Cookies de estatísticas" hidden>
+    <p>Com sua autorização, usamos cookies do Google Analytics para medir visitas.</p>
+    <div class="acoes-cookies">
+        <button id="aceitar-cookies" type="button">Aceitar</button>
+        <button id="recusar-cookies" type="button">Recusar</button>
+    </div>
+</section>
+
 
 <header class="topo">
     <div class="topo-conteudo">
@@ -38,7 +64,7 @@
             </span>
 
             <span class="topo-versao">
-                v0.2.1
+                v0.3.0
             </span>
 
             <span class="topo-badge">
@@ -494,14 +520,17 @@
         <span>
             <span id="anoAtual"></span>
             · Impressão 3D
-            · v0.2.1
+            · v0.3.0
         </span>
 
     </div>
 
 </footer>
 
-<script src="script.js?v=0.2.1"></script>
+<script src="script.js?v=0.3.0"></script>
 
+<button id="preferencias-cookies" type="button" aria-controls="aviso-cookies" hidden>
+    Preferências de cookies
+</button>
 </body>
 </html>
